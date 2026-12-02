@@ -1,13 +1,13 @@
 {% set name = "ppigrf" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ppigrf-{{ version }}.tar.gz
-  sha256: 4e0f7eccaae7c793fce92ab1f953fae15ec02e24fd0af6c2a3f77db08fc0fb3e
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ppigrf-{{ version }}.tar.gz
+  sha256: 442be7394f736b35c57be27d28230931eaca5c54f56e3308de771bb52f3a0c97
 
 build:
   noarch: python
